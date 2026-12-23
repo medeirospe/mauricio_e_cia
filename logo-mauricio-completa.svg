@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 157">
+  <title>Mauricio &amp; Cia Hair Style</title>
+  <g fill="none" stroke="#d7c3af" stroke-width=".8" transform="translate(37 2)"><path d="M26 16h24l12 12v24L50 64H26L14 52V28Z"/>
+<path d="M38 14l26 26-26 26-26-26Z"/>
+<path d="M20 22h36v36H20Z"/>
+<path d="M27 14h22l14 15v22L49 66H27L13 51V29Z" transform="rotate(15 38 40)"/></g>
+  <g fill="#d7c3af" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22">
+    <text x="75" y="100" textLength="108" lengthAdjust="spacingAndGlyphs">MAURICIO</text>
+    <text x="75" y="122" textLength="62" lengthAdjust="spacingAndGlyphs">&amp; CIA</text>
+  </g>
+  <text fill="#d7c3af" x="75" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.4" letter-spacing="2.2">HAIR STYLE</text>
+</svg>
